@@ -1,0 +1,9 @@
+# Runtime dependencies for the FastAPI/LangGraph backend.
+# Frontend dependencies are managed separately in frontend/package.json.
+
+fastapi==0.141.1
+langgraph==1.2.10
+openai==2.52.0
+python-dotenv==1.2.2
+sse-starlette==2.2.1
+uvicorn==0.52.0

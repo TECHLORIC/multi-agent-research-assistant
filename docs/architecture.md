@@ -1,0 +1,22 @@
+User
+   │
+   ▼
+FastAPI
+   │
+   ▼
+LangGraph
+   │
+   ▼
+Planner
+   │
+   ▼
+Search
+   │
+   ▼
+Research
+   │
+   ▼
+Writer
+   │
+   ▼
+Reviewer

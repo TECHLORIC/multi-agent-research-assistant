@@ -1,0 +1,71 @@
+# Python bytecode and tooling
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.pyre/
+.hypothesis/
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+
+# Logs and local runtime files
+*.log
+logs/
+*.pid
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Next.js
+frontend/.next/
+frontend/node_modules/
+frontend/out/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/*.tsbuildinfo
+
+# Build
+dist/
+build/
+*.egg-info/
+.eggs/
+wheelhouse/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+.coverage.*
+
+# SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Local research output (keep the directory itself available if needed)
+reports/*
+!reports/.gitkeep
